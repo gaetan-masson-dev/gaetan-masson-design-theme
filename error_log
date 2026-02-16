@@ -1,0 +1,8 @@
+[07-Nov-2024 23:44:18 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home3/gaetanma/public_html/wp-content/themes/gaetan_masson_design_2021-10-03_11-02/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home3/gaetanma/public_html/wp-content/themes/gaetan_masson_design_2021-10-03_11-02/404.php on line 10
+[08-Nov-2024 13:57:02 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home3/gaetanma/public_html/wp-content/themes/gaetan_masson_design_2021-10-03_11-02/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home3/gaetanma/public_html/wp-content/themes/gaetan_masson_design_2021-10-03_11-02/404.php on line 10
