@@ -47,9 +47,12 @@
 			<div class="entry__meta">
 
 				<?php
-				$post__role = get_field('post__role');
-				$post__length = get_field('post__length');
-				$post__team_size = get_field('post__team-size');
+				$post_id = get_the_ID();
+				$post__role = get_field( 'post__role', $post_id );
+				$post__length = get_field( 'post__length', $post_id );
+				$post__team_size = get_field( 'post__team-size', $post_id );
+				$post__scope = get_field( 'post__scope', $post_id );
+				$post__focus = get_field( 'post__focus', $post_id );
 
 				if( $post__role ):
 				?>
@@ -83,8 +86,29 @@
 
 				<?php 
 				endif;
+				
+				if( $post__scope ):
 				?>
 
+				<div class="entry__meta-item">
+					<span class="entry__meta-title">Scope</span>
+					<span class="entry__meta-content"><?php echo esc_html( $post__scope ); ?></span>
+				</div>
+
+				<?php 
+				endif;
+
+				if( $post__focus ):
+				?>
+
+				<div class="entry__meta-item">
+					<span class="entry__meta-title">Focus</span>
+					<span class="entry__meta-content"><?php echo esc_html( $post__focus ); ?></span>
+				</div>
+
+				<?php 
+				endif;
+				?>
 			</div>
 		</div>
 	</div>
